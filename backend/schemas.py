@@ -24,8 +24,8 @@ class CourseResponse(BaseModel):
     price: float
     category: str
     difficulty: str
-    thumbnail: str | None
-    instructor_id: int
+    thumbnail: str | None = None
+    instructor_id: int | None = None
     created_at: datetime
 
     class Config:
